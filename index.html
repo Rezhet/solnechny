@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Жилой комплекс «Солнечный»" />
+    <title>Жилой комплекс «Солнечный»</title>
+
+    <!-- Bootstrap 5.3.9 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+          <span class="brand-mark">☀</span>
+          <span>СОЛНЕЧНЫЙ</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          id="menuToggle"
+          aria-controls="mainMenu"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#about">О комплексе</a></li>
+            <li class="nav-item"><a class="nav-link" href="#advantages">Преимущества</a></li>
+            <li class="nav-item"><a class="nav-link" href="#apartments">Квартиры</a></li>
+            <li class="nav-item"><a class="nav-link" href="#location">Расположение</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-sun login-button" href="login.html">Вход</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div
+          id="heroCarousel"
+          class="carousel slide carousel-fade"
+            >
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              class="active"
+              aria-current="true"
+              aria-label="Слайд 1"
+            ></button>
+            <button
+              type="button"
+              aria-label="Слайд 2"
+            ></button>
+            <button
+              type="button"
+              aria-label="Слайд 3"
+            ></button>
+            <button
+              type="button"
+              aria-label="Слайд 4"
+            ></button>
+            <button
+              type="button"
+              aria-label="Слайд 5"
+            ></button>
+            <button
+              type="button"
+              aria-label="Слайд 6"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <!-- Слайд 1 -->
+            <div class="carousel-item active">
+              <div class="hero-slide hero-slide-1">
+                <div class="container">
+                  <div class="hero-content">
+                    <span class="hero-label"
+                      >Место, куда хочется возвращаться</span
+                    >
+                    <h1 class="mb-4">Ваш новый дом —<br />«Солнечный»</h1>
+                    <p class="mb-4">
+                      Современный жилой комплекс для комфортной жизни.
+                    </p>
+                    <a href="#apartments" class="btn btn-sun btn-lg"
+                      >Выбрать квартиру</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Слайд 2 -->
+            <div class="carousel-item">
+              <div class="hero-slide hero-slide-2">
+                <div class="container">
+                  <div class="hero-content">
+                    <span class="hero-label">Пространство для вашей семьи</span>
+                    <h1 class="mb-4">
+                      Комфорт начинается<br />с правильного выбора
+                    </h1>
+                    <p class="mb-4">
+                      Продуманные планировки и всё необходимое для жизни.
+                    </p>
+                    <a href="#about" class="btn btn-sun btn-lg">О комплексе</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Слайд 3 -->
+            <div class="carousel-item">
+              <div class="hero-slide hero-slide-3">
+                <div class="container">
+                  <div class="hero-content">
+                    <span class="hero-label">Найдите квартиру своей мечты</span>
+                    <h1 class="mb-4">
+                      Создайте свою<br />историю в «Солнечном»
+                    </h1>
+                    <p class="mb-4">Выберите подходящую планировку.</p>
+                    <a href="#contacts" class="btn btn-sun btn-lg"
+                      >Оставить заявку</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Слайд 4 -->
+            <div class="carousel-item">
+              <div class="hero-slide hero-slide-4">
+                <div class="container">
+                  <div class="hero-content">
+                    <span class="hero-label">Безопасность и уют</span>
+                    <h1 class="mb-4">Ваше спокойствие —<br />наш приоритет</h1>
+                    <p class="mb-4">
+                      Видеонаблюдение, закрытый двор и тихие соседи.
+                    </p>
+                    <a href="#advantages" class="btn btn-sun btn-lg"
+                      >Узнать больше</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Слайд 5 -->
+            <div class="carousel-item">
+              <div class="hero-slide hero-slide-5">
+                <div class="container">
+                  <div class="hero-content">
+                    <span class="hero-label">Инфраструктура рядом</span>
+                    <h1 class="mb-4">
+                      Всё под рукой:<br />школы, парки, магазины
+                    </h1>
+                    <p class="mb-4">
+                      Идеальное расположение для семейной жизни.
+                    </p>
+                    <a href="#location" class="btn btn-sun btn-lg">На карте</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Слайд 6 -->
+            <div class="carousel-item">
+              <div class="hero-slide hero-slide-6">
+                <div class="container">
+                  <div class="hero-content">
+                    <span class="hero-label">Готовые решения</span>
+                    <h1 class="mb-4">Квартиры с<br />отделкой White Box</h1>
+                    <p class="mb-4">
+                      Заезжайте и живите сразу после получения ключей.
+                    </p>
+                    <a href="#apartments" class="btn btn-sun btn-lg"
+                      >Смотреть планировки</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Предыдущий слайд</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Следующий слайд</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section-space" id="advantages">
+        <div class="container">
+          <div class="text-center mb-5">
+            <div class="eyebrow mb-2">Жизнь с комфортом</div>
+            <h2 class="section-title display-5 mb-3">Всё для вашей семьи</h2>
+            <p class="section-subtitle mx-auto">
+              Мы продумали детали, которые делают каждый день удобнее: от
+              безопасного двора до мест для отдыха.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">🌳</div>
+                <h5 class="fw-bold">Зелёный двор</h5>
+                <p>
+                  Озеленённая территория, прогулочные дорожки и уютные зоны
+                  отдыха.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h5 class="fw-bold">Безопасность</h5>
+                <p>
+                  Освещённая территория, видеонаблюдение и удобный доступ в дом.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">🚗</div>
+                <h5 class="fw-bold">Парковка</h5>
+                <p>
+                  Предусмотрены удобные места для автомобилей жителей и гостей.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <div class="feature-card">
+                <div class="feature-icon">🛝</div>
+                <h5 class="fw-bold">Детские площадки</h5>
+                <p>Пространство для игр, общения и активного отдыха детей.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- О комплексе -->
+      <section class="about-section section-space" id="about">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+              <img
+                class="about-photo"
+                src="img/complex.avif"
+                alt="Современный жилой дом с благоустроенной территорией"
+              />
+            </div>
+            <div class="col-lg-6">
+              <div class="eyebrow mb-2">О жилом комплексе</div>
+              <h2 class="section-title display-5 mb-3">
+                Больше, чем просто квартира
+              </h2>
+              <p class="section-subtitle">
+                «Солнечный» — это современная архитектура, функциональные
+                планировки и приятная атмосфера для жизни. Здесь можно
+                наслаждаться тишиной дома и оставаться рядом с городской
+                инфраструктурой.
+              </p>
+              <ul class="about-list">
+                <li>Современные планировки для разных потребностей</li>
+                <li>Просторные входные группы</li>
+                <li>Благоустроенная территория комплекса</li>
+                <li>Места для прогулок и семейного отдыха</li>
+              </ul>
+              <a href="#contacts" class="btn btn-sun mt-3"
+                >Получить консультацию</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="apartments">
+        <div class="container">
+          <div
+            class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-5"
+          >
+            <div>
+              <div class="eyebrow mb-2">Выберите своё пространство</div>
+              <h2 class="section-title display-5 mb-2">Варианты квартир</h2>
+              <p class="section-subtitle mb-0">
+                Несколько форматов жилья для комфортной жизни.
+              </p>
+            </div>
+            <a href="#contacts" class="btn btn-outline-dark px-4"
+              >Узнать о наличии</a
+            >
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <div class="apartment-card">
+                <img src="img/kv1.avif" alt="Светлая однокомнатная квартира" />
+                <div class="apartment-card-body">
+                  <h4 class="fw-bold">1-комнатная</h4>
+                  <p class="mb-2">
+                    Практичное решение для одного человека или молодой пары.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="text-secondary">от 35 м²</span>
+                    <span class="price">от 3,5 млн ₽</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="apartment-card">
+                <img
+                  src="img/kv2.avif"
+                  alt="Современная двухкомнатная квартира"
+                />
+                <div class="apartment-card-body">
+                  <h4 class="fw-bold">2-комнатная</h4>
+                  <p class="mb-2">
+                    Больше личного пространства и места для семейного отдыха.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="text-secondary">от 52 м²</span>
+                    <span class="price">от 5,1 млн ₽</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="apartment-card">
+                <img
+                  src="img/kv3.avif"
+                  alt="Просторная трёхкомнатная квартира"
+                />
+                <div class="apartment-card-body">
+                  <h4 class="fw-bold">3-комнатная</h4>
+                  <p class="mb-2">
+                    Просторная квартира для большой семьи и уютных вечеров.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="text-secondary">от 74 м²</span>
+                    <span class="price">от 7,2 млн ₽</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="form-note mt-3">
+            * Цены и характеристики указаны в качестве примера.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-space pt-0" id="location">
+        <div class="container">
+          <div class="mb-5">
+            <div class="eyebrow mb-2">Где нас найти</div>
+            <h2 class="section-title display-5 mb-3">Расположение комплекса</h2>
+          </div>
+
+          <div class="row g-4 align-items-stretch mb-4">
+            <div class="col-lg-5">
+              <div class="location-box">
+                <div class="eyebrow text-warning mb-2">
+                  Жилой комплекс «Солнечный»
+                </div>
+                <h3 class="section-title display-6 mb-3">
+                  Город рядом,<br />тишина дома
+                </h3>
+                <p>
+                  Микрорайон «Солнечный» — это современный проект комплексного
+                  освоения территории комфорт-класса на юге Екатеринбурга
+                  (Чкаловский район), созданный по принципу «город в городе».
+                  Район сочетает европейскую квартальную застройку переменной
+                  этажности с развитой социальной, спортивной и коммерческой
+                  инфраструктурой, где всё необходимое находится в шаговой
+                  доступности.
+                </p>
+                <div>
+                  <a href="#contacts" class="btn btn-sun mt-2"
+                    >Оставить заявку</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="location-info">
+                <h4 class="fw-bold mb-4">Контактная информация</h4>
+                <p><strong>Адрес:</strong> [Екатеринбург, Чкаловский район]</p>
+                <p>
+                  <strong>Локация:</strong> Юго-западная часть города (ул.
+                  Лучистая, Счастливая, Чемпионов, Золотистый бульвар), до
+                  станции метро «Ботаническая» — около 8 км.
+                </p>
+                <p><strong>Телефон:</strong> [+7 (___) ___-__-__]</p>
+                <p><strong>Email:</strong> [zastroyshik.@mail.ru]</p>
+                <p><strong>Режим работы:</strong> [Пн–Пт, 09:00–18:00]</p>
+                <hr class="my-4" />
+                <h5 class="fw-bold mb-2">Как добраться</h5>
+                <p class="mb-0">
+                  • На трамвае: маршрут № 9 напрямую от станции метро
+                  «Ботаническая» (до жилых кварталов от конечной остановки —
+                  около 15 минут пешком).<br />• На автобусе: маршруты № 81 и №
+                  67 из центра города, а также № 58, 76 и 77 из других районов.
+                  Основные остановки находятся у ритейл-парка «Солнечный» и на
+                  ул. Лучистой.<br />
+                  • На автомобиле: удобный заезд со стороны улицы Лучистой
+                  (через ул. 2-ю Новосибирскую и Амундсена) или по южному
+                  полукольцу ЕКАД. Дорога из центра без пробок занимает 25–35
+                  минут.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <h4 class="fw-bold mb-3">Карта проезда</h4>
+          <iframe
+            class="map-frame"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7358.873735002447!2d60.561011182561344!3d56.74629290144408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x43c166265191305b%3A0x3eaacde1c9f89ff5!2z0KHQvtC70L3QtdGH0L3Ri9C5!5e0!3m2!1sru!2sru!4v1795542844111!5m2!1sru!2sru"
+            title="Карта расположения жилого комплекса Солнечный"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- Форма заявки -->
+      <section class="contact-section section-space" id="contacts">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 col-xl-7">
+              <div class="contact-card">
+                <div class="text-center mb-4">
+                  <div class="eyebrow mb-2">Свяжитесь с нами</div>
+                  <h2 class="section-title display-6 mb-2">
+                    Запишитесь на консультацию
+                  </h2>
+                  <p class="section-subtitle mx-auto mb-0">
+                    Оставьте контакты, и наш специалист поможет подобрать
+                    подходящую квартиру.
+                  </p>
+                </div>
+
+                <form id="contactForm">
+                  <div class="mb-3">
+                    <label for="userName" class="form-label fw-semibold"
+                      >Ваше имя</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="userName"
+                      placeholder="Например, Иван"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="userPhone" class="form-label fw-semibold"
+                      >Номер телефона</label
+                    >
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="userPhone"
+                      placeholder="+7 (___) ___-__-__"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="userMessage" class="form-label fw-semibold"
+                      >Комментарий (необязательно)</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="userMessage"
+                      rows="3"
+                      placeholder="Какая квартира вас интересует?"
+                    ></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-sun w-100">
+                    Отправить заявку
+                  </button>
+                  <p class="form-note text-center mt-3 mb-0">
+                    Нажимая на кнопку, вы соглашаетесь на обработку персональных
+                    данных.
+                  </p>
+                  <div
+                    id="formMessage"
+                    class="alert alert-success mt-3 d-none"
+                    role="status"
+                  >
+                    Спасибо! Заявка в обработке.
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-6">
+            <div class="fw-bold text-white">☀ ЖИЛОЙ КОМПЛЕКС «СОЛНЕЧНЫЙ»</div>
+            <small>Место, куда хочется возвращаться</small>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#home" class="me-3">Главная</a>
+            <a href="#apartments" class="me-3">Квартиры</a>
+            <a href="#contacts">Контакты</a>
+          </div>
+        </div>
+        <hr class="border-secondary my-3" />
+        <div
+          class="d-flex flex-column flex-sm-row justify-content-between gap-2"
+        >
+          <small>© 2026 Жилой комплекс «Солнечный»</small>
+          <small>Демонстрационный учебный макет сайта</small>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
